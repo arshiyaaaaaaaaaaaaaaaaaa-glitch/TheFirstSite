@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>شرکت صنعتی نمونه</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      direction: rtl;
+      color: #333;
+    }
+    header {
+      background-color: #004080;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: flex-start;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    header a:hover, header a.active {
+      background-color: #0066cc;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+      min-height: 400px;
+    }
+    h1 {
+      color: #004080;
+      margin-bottom: 15px;
+    }
+    p {
+      line-height: 1.6;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    footer {
+      margin: 40px auto;
+      max-width: 900px;
+      text-align: center;
+      font-size: 14px;
+      color: #777;
+      padding: 15px;
+      border-top: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a id="nav-home" class="active" onclick="showSection('home')">صفحه اصلی</a>
+  <a id="nav-services" onclick="showSection('services')">خدمات</a>
+  <a id="nav-resume" onclick="showSection('resume')">رزومه</a>
+  <a id="nav-about" onclick="showSection('about')">درباره ما</a>
+</header>
+
+<main>
+  <section id="home" class="content-section">
+    <h1>شرکت صنعتی نمونه</h1>
+    <p>
+      شرکت صنعتی نمونه با بیش از ۲۰ سال سابقه در زمینه تولید قطعات صنعتی، یکی از پیشگامان صنعت کشور است.  
+      ما با بهره‌گیری از فناوری‌های روز دنیا و تیمی مجرب، انواع قطعات با کیفیت بالا را برای صنایع مختلف تولید می‌کنیم.
+    </p>
+    <p>
+      هدف ما ارتقاء کیفیت محصولات صنعتی و حمایت از تولید داخلی است. در کنار رعایت استانداردهای بین‌المللی، همواره تلاش می‌کنیم نیازهای مشتریان را به بهترین شکل ممکن برآورده کنیم.
+    </p>
+    <p>
+      اگر به دنبال قطعاتی با دوام، دقیق و مقرون‌به‌صرفه هستید، شرکت صنعتی نمونه انتخابی مطمئن برای شماست.
+    </p>
+  </section>
+
+  <section id="services" class="content-section" style="display:none;">
+    <h1>خدمات شرکت صنعتی نمونه</h1>
+    <p>
+      شرکت صنعتی نمونه طیف گسترده‌ای از خدمات را در زمینه طراحی، تولید و تست قطعات صنعتی ارائه می‌دهد.
+      ما به صورت تخصصی در تولید قطعات فلزی، پلاستیکی، و کامپوزیتی فعالیت داریم.
+    </p>
+    <p>
+      خدمات ما شامل مهندسی معکوس، نمونه‌سازی سریع، تولید انبوه و کنترل کیفیت دقیق است. تیم فنی ما آماده همکاری با صنایع مختلف مانند خودروسازی، نفت و گاز، پتروشیمی و ماشین‌سازی می‌باشد.
+    </p>
+    <p>
+      با استفاده از تجهیزات مدرن و فناوری‌های نوین، تضمین می‌کنیم که هر قطعه تولیدی مطابق با مشخصات فنی و استانداردهای بین‌المللی باشد.
+      هدف ما ارائه خدماتی است که فراتر از انتظارات مشتریان باشد و به رشد و پیشرفت صنایع کشور کمک کند.
+    </p>
+    <p>
+      برای اطلاعات بیشتر و مشاوره تخصصی می‌توانید با واحد خدمات مشتریان ما تماس بگیرید.
+    </p>
+  </section>
+
+  <section id="resume" class="content-section" style="display:none;">
+    <h1>رزومه و سوابق شرکت صنعتی نمونه</h1>
+    <p>
+      شرکت صنعتی نمونه از سال ۱۳۸۰ فعالیت خود را در صنعت تولید قطعات صنعتی آغاز کرده است.  
+      طی این سال‌ها پروژه‌های متعددی در صنایع مختلف کشور با موفقیت به پایان رسانده‌ایم.
+    </p>
+    <p>
+      از جمله پروژه‌های بزرگ ما می‌توان به همکاری با شرکت‌های مطرح خودروسازی و پتروشیمی اشاره کرد که طی آن قطعات بسیار حساس و دقیق تولید شده است.
+    </p>
+    <p>
+      تیم مهندسی ما متشکل از کارشناسان و متخصصان با تجربه است که با بهره‌گیری از دانش روز و آزمایشگاه‌های پیشرفته، کیفیت و دوام محصولات را تضمین می‌کنند.
+    </p>
+    <p>
+      همچنین، شرکت ما دارای گواهینامه‌های معتبر بین‌المللی مانند ISO 9001 و ISO 14001 می‌باشد که بیانگر تعهد ما به کیفیت و محیط زیست است.
+    </p>
+    <p>
+      در مسیر پیشرفت، به سرمایه‌گذاری در تحقیق و توسعه اهمیت زیادی می‌دهیم تا همیشه بتوانیم نوآوری و بهبود مستمر را در محصولات خود داشته باشیم.
+    </p>
+  </section>
+
+  <section id="about" class="content-section" style="display:none;">
+    <h1>درباره شرکت صنعتی نمونه</h1>
+    <p>
+      شرکت صنعتی نمونه با هدف توسعه صنعت داخلی و تولید قطعات با کیفیت تاسیس شده است.
+      ما معتقدیم که پیشرفت صنایع کشور وابسته به کیفیت مواد اولیه و قطعات مصرفی می‌باشد.
+    </p>
+    <p>
+      در طول سال‌های فعالیت، تلاش کرده‌ایم با بهره‌گیری از تکنولوژی‌های نوین و نیروی انسانی متخصص، محصولات متنوع و با دوام تولید کنیم.
+      رضایت مشتریان و تعهد به کیفیت، ارزش‌های اصلی ما هستند.
+    </p>
+    <p>
+      دفتر مرکزی شرکت در تهران قرار دارد و دارای چندین کارخانه مجهز در نقاط مختلف کشور است.
+      این کارخانه‌ها با استفاده از خطوط تولید خودکار و نیمه‌خودکار، قطعاتی با دقت بالا و استانداردهای جهانی تولید می‌کنند.
+    </p>
+    <p>
+      به آینده با دیدی روشن و هدفی بزرگ می‌نگریم و معتقدیم با همکاری تیمی قوی، می‌توانیم سهمی موثر در توسعه صنعتی کشور داشته باشیم.
+    </p>
+    <p>
+      از شما دعوت می‌کنیم با ما همراه شوید و تجربه کیفیت و تخصص را با شرکت صنعتی نمونه تجربه کنید.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>سایت توسط ارشیا اسمعیلی ساخته شده است.</p>
+</footer>
+
+<script>
+  function showSection(sectionId) {
+    const sections = document.querySelectorAll('.content-section');
+    sections.forEach(sec => {
+      sec.style.display = 'none';
+    });
+    document.getElementById(sectionId).style.display = 'block';
+
+    const links = document.querySelectorAll('header a');
+    links.forEach(link => {
+      link.classList.remove('active');
+    });
+    document.getElementById('nav-' + sectionId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
